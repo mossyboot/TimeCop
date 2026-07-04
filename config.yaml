@@ -1,0 +1,25 @@
+discord:
+  channel_id: 0
+
+calendar:
+  calendar_id: "primary"
+  timezone: "Asia/Manila"
+
+schedule:
+  weekly_digest:
+    day: "saturday"
+    time: "08:00"
+  monthly_digest:
+    day: 1
+    time: "09:00"
+
+escalation:
+  critical:
+    daily_alert_days_before: 7
+  important:
+    standalone_alert_days: [7, 3, 1, 0]
+
+priority_colors:
+  critical: [11]
+  important: [6, 4]
+  recurring: [2, 10]
