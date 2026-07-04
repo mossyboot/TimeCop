@@ -26,10 +26,6 @@ class MonthlyDigestSchedule(BaseModel):
     day: int
     time: str
 
-class ScheduleConfig(BaseModel):
-    weekly_digest: WeeklyDigestSchedule
-    monthly_digest: MonthlyDigestSchedule
-
 class CriticalEscalation(BaseModel):
     daily_alert_days_before: int
 
@@ -39,7 +35,18 @@ class ImportantEscalation(BaseModel):
 class EscalationConfig(BaseModel):
     critical: CriticalEscalation
     important: ImportantEscalation
-    
+
+class EscalationCheckSchedule(BaseModel):
+    time: str
+
+class TodayDigestSchedule(BaseModel):
+    time: str
+
+class ScheduleConfig(BaseModel):
+    weekly_digest: WeeklyDigestSchedule
+    monthly_digest: MonthlyDigestSchedule
+    escalation_check: EscalationCheckSchedule
+    today_digest: TodayDigestSchedule
 class PriorityColors(BaseModel):
     critical: list[int]
     important: list[int]

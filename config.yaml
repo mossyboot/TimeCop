@@ -1,5 +1,5 @@
 discord:
-  channel_id: 0
+  channel_id: 1521779612739309658
 
 calendar:
   calendar_id: "primary"
@@ -12,6 +12,11 @@ schedule:
   monthly_digest:
     day: 1
     time: "09:00"
+  escalation_check:
+    time: "08:00"
+  today_digest:
+    #time: "07:00"
+    time: "21:09"
 
 escalation:
   critical:

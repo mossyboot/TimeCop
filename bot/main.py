@@ -1,7 +1,11 @@
+import logging
+
 import discord
 from bot.calendar_client import get_calendar_service
 from bot.config import Settings, load_config
-from bot.scheduler import start_scheduler 
+from bot.scheduler import start_scheduler
+
+logging.basicConfig(level=logging.INFO)
 
 
 class MyClient(discord.Client):
